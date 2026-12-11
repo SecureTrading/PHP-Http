@@ -1,10 +1,10 @@
 {
   "name" : "securetrading/http",
-  "version" : "4.0.1",
+  "version" : "4.0.2",
   "description" : "Secure Trading's HTTP package - provides a generic HTTP interface and an implementation that uses cURL.  Supports logic for retries; SSL verification; etc.",
   "license" : "MIT",
   "require" : {
-    "php" : "^8.2",
+    "php" : "^8.1",
     "securetrading/exception" : "^1.0.1",
     "securetrading/ioc" : "^3.0",
     "psr/log" : "^3.0"
